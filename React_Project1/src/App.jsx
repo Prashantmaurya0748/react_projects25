@@ -2,6 +2,7 @@ import React from 'react'
 import Accordian from './componets/accordian'
 import RandomColor from './componets/random-color'
 import Star_rating from './componets/star-rating/Star_rating'
+import ImageSlider from './componets/image_slider'
 
 const App = () => {
   return (
@@ -9,7 +10,9 @@ const App = () => {
 
       {/* <Accordian/> */}
       {/* <RandomColor/> */}
-      <Star_rating noOfStars={10}/>     
+      {/* <Star_rating noOfStars={10}/>*/}
+      <ImageSlider url={'https://picsum.photos/v2/list'} page={'1'} limit={'10'} />
+      
     </div>
   )
 }
