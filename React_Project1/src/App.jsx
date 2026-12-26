@@ -7,6 +7,7 @@ import LoadMoreData from './componets/load-more-data'
 import QrCodeGenrator from './componets/qr_code/qrCodeGenrator'
 import DarkLight from './componets/dark_light/DarkLight'
 import ScrollIndicators from './componets/scroll-indicaotors/ScrollIndicators'
+import TabTest from './componets/custom-tabs/TabTest'
 const App = () => {
   return (
     <div className='flex justify-between'>
@@ -18,7 +19,8 @@ const App = () => {
       {/* <LoadMoreData/> */}
       {/* <QrCodeGenrator/> */}
       {/* <DarkLight/> */}
-      <ScrollIndicators/>
+      {/* <ScrollIndicators/> */}
+      <TabTest/>
       
     </div>
   )
